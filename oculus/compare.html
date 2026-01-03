@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OCULUS – Player Comparison</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">OCULUS</div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="player.html">Players</a>
+    <a href="#" class="active">Compare</a>
+  </div>
+</nav>
+
+<section class="container">
+
+  <div class="section-title">
+    <h2>Player Comparison</h2>
+    <p>Side-by-side performance overview</p>
+  </div>
+
+  <div class="grid">
+
+    <!-- PLAYER 1 -->
+    <div class="card">
+      <h3>James Carter</h3>
+      <p>RW · 24 · €18.5m</p>
+      <canvas id="p1"></canvas>
+      <p>Shots on Target: 1.6</p>
+      <p>Tackles: 2.8</p>
+      <p>Headers: 1.3</p>
+    </div>
+
+    <!-- PLAYER 2 -->
+    <div class="card">
+      <h3>Luca Moretti</h3>
+      <p>RW · 22 · €14.2m</p>
+      <canvas id="p2"></canvas>
+      <p>Shots on Target: 1.9</p>
+      <p>Tackles: 2.1</p>
+      <p>Headers: 0.9</p>
+    </div>
+
+    <!-- PLAYER 3 -->
+    <div class="card">
+      <h3>Daniel Okafor</h3>
+      <p>ST · 25 · €21.0m</p>
+      <canvas id="p3"></canvas>
+      <p>Shots on Target: 2.4</p>
+      <p>Tackles: 1.2</p>
+      <p>Headers: 2.8</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function radial(id, value) {
+  new Chart(document.getElementById(id), {
+    type: "doughnut",
+    data: {
+      datasets: [{
+        data: [value, 100 - value],
+        backgroundColor: ["#b78cff", "rgba(255,255,255,0.08)"],
+        borderWidth: 0
+      }]
+    },
+    options: {
+      cutout: "70%",
+      plugins: { legend: { display: false }, tooltip: { enabled: false } }
+    }
+  });
+}
+
+radial("p1", 78);
+radial("p2", 72);
+radial("p3", 84);
+</script>
+
+</body>
+</html>

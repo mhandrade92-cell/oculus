@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "name": "Marcus Adeyemi",
+    "age": 23,
+    "position": "RW",
+    "club": "North London FC",
+    "league": "Premier League",
+    "marketValue": 18000000,
+    "lastGame": {
+      "shotsOnTarget": 2,
+      "shotsOffTarget": 1,
+      "tackles": 3,
+      "headers": 1,
+      "fouls": 2
+    },
+    "seasonAverage": {
+      "shotsOnTarget": 1.4,
+      "shotsOffTarget": 1.9,
+      "tackles": 2.1,
+      "headers": 0.8,
+      "fouls": 1.3
+    }
+  }
+]
